@@ -11,8 +11,6 @@ Java 17+ | Swing | JDBC | MySQL 8.0.16+
    database `smart_appliance_db`, all tables and sample data automatically. Settings are saved in
    `db.properties` (not in source code; do not share or commit this file).
 
-## Default administrator
-Email `admin@smartappliance.com`  Password `Admin1234`  -> change it at once with "Change password".
 
 ## Structure
 - `smartappliance.db`  database layer: connection, DAOs (CRUD), validation, password hashing (PBKDF2)
