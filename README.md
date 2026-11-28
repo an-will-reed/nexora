@@ -97,9 +97,7 @@ KEY FEATURES:=
         <> Stores customer details, product information, orders, repair requests, and complaint records in a MySQL database.
         <> Uses JDBC to connect the Java application to the database
 
-
-Student 1 – Database & Backend Logic
-        Anitta
+Database & Backend Logic
 
     Design the database schema (tables for users, products, second-hand listings, orders, repairs, complaints, etc.).
 
@@ -109,8 +107,7 @@ Student 1 – Database & Backend Logic
 
     Ensure data integrity (constraints, relationships, normalization).
 
- Student 2 – Frontend (GUI)
-        Akash
+Frontend (GUI)
 
     Develop the Java Swing interface (login, product catalog, second-hand listings, repair booking, complaint registration).
 
@@ -120,8 +117,8 @@ Student 1 – Database & Backend Logic
 
     Focus on UI/UX design for clarity and ease of use.
 
-Student 3 – Application Features & Business Logic
-        Swetha
+Application Features & Business Logic
+      
 
     Implement core functionalities:
 
@@ -137,8 +134,7 @@ Student 3 – Application Features & Business Logic
 
     Integrate search functionality for nearby shops/service centres.
 
-Student 4 – Admin & System Management
-        Archana
+Admin & System Management
     
     Build admin dashboard:
 
